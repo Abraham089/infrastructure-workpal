@@ -1,7 +1,7 @@
 <h1>Repositorio para la infraestructura de workpal</h1>
 
 <h2>Crear el namespace antes de levantar los recursos del backend</h2>
-<p>kubectl create namespace workpak</p>
+<p>kubectl create namespace workpal</p>
 
 <h2>Comando para iniciar el manifest del backend:</h2>
 <p>kubectl apply -f /kubernetes/backend_manifest.yaml</p>
