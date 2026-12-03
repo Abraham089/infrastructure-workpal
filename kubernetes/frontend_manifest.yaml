@@ -16,6 +16,7 @@ spec:
       containers:
         - name: frontend-workpal
           image: ghcr.io/vicentt16/workpalfrontend:dev-latest
+          imagePullPolicy: Always
           resources:
             requests:
               memory: "128Mi"
